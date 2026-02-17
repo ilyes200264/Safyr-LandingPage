@@ -5,9 +5,12 @@
 
 export const assets = {
   logo: {
-    // Placeholder logo text — replace with actual SVG path when available
-    text: "Safyr",
-    icon: null, // SVG path or import
+    src: "/logo.png",
+    alt: "Safyr — Management & Security Platform",
+    width: 120,   // intrinsic display width in navbar
+    height: 56,   // intrinsic display height in navbar
+    footerWidth: 140,
+    footerHeight: 65,
   },
 
   // Hero & about section images (Pexels/Unsplash)

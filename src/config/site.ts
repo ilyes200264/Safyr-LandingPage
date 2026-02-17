@@ -5,7 +5,7 @@
 
 export const siteConfig = {
   name: "Safyr",
-  tagline: "All-in-One HR & Operations Platform",
+  tagline: "Management & Security Platform",
   description:
     "Safyr unifies HR management, digital logbooks, payroll, and operations into one powerful platform for growing companies.",
   url: "https://safyr.com",

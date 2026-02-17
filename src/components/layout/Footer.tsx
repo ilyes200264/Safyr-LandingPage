@@ -1,14 +1,10 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { useReducedMotion } from "framer-motion";
-import {
-  Linkedin,
-  Twitter,
-  Github,
-  Youtube,
-} from "lucide-react";
+import Image from "next/image";
+import { motion, useReducedMotion } from "framer-motion";
+import { Linkedin, Twitter, Github, Youtube } from "lucide-react";
 import { siteConfig } from "@/config/site";
+import { assets } from "@/config/assets";
 
 function AnimatedContainer({
   delay = 0,
@@ -51,23 +47,14 @@ export default function Footer() {
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-10">
           {/* Brand column */}
           <AnimatedContainer delay={0} className="lg:col-span-1">
-            <div className="flex items-center gap-2.5 mb-4">
-              <div className="w-8 h-8 rounded-lg bg-[#22d3ee] flex items-center justify-center shadow-[0_0_16px_rgba(34,211,238,0.4)]">
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  className="w-5 h-5 text-[#0f172a]"
-                  stroke="currentColor"
-                  strokeWidth={2.5}
-                >
-                  <path d="M12 2L2 7l10 5 10-5-10-5z" />
-                  <path d="M2 17l10 5 10-5" />
-                  <path d="M2 12l10 5 10-5" />
-                </svg>
-              </div>
-              <span className="text-[#f1f5f9] font-bold text-lg tracking-tight">
-                {siteConfig.name}
-              </span>
+            <div className="mb-5">
+              <Image
+                src={assets.logo.src}
+                alt={assets.logo.alt}
+                width={assets.logo.footerWidth}
+                height={assets.logo.footerHeight}
+                className="h-[52px] w-auto object-contain drop-shadow-[0_0_10px_rgba(34,211,238,0.3)]"
+              />
             </div>
             <p className="text-sm text-[#64748b] leading-relaxed mb-6 max-w-xs">
               {siteConfig.footer.tagline}

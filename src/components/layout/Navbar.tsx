@@ -1,10 +1,12 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/config/site";
+import { assets } from "@/config/assets";
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 import { toggleMobileMenu, closeMobileMenu } from "@/store/uiSlice";
 import { cn } from "@/lib/utils";
@@ -43,19 +45,21 @@ export default function Navbar() {
           {/* Logo */}
           <a
             href="#"
-            className="flex items-center gap-2.5 group"
-            onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }}
+            className="flex items-center group transition-opacity hover:opacity-90"
+            onClick={(e) => {
+              e.preventDefault();
+              window.scrollTo({ top: 0, behavior: "smooth" });
+            }}
+            aria-label={`${siteConfig.name} — back to top`}
           >
-            <div className="w-8 h-8 rounded-lg bg-[#22d3ee] flex items-center justify-center shadow-[0_0_16px_rgba(34,211,238,0.5)]">
-              <svg viewBox="0 0 24 24" fill="none" className="w-5 h-5 text-[#0f172a]" stroke="currentColor" strokeWidth={2.5}>
-                <path d="M12 2L2 7l10 5 10-5-10-5z" />
-                <path d="M2 17l10 5 10-5" />
-                <path d="M2 12l10 5 10-5" />
-              </svg>
-            </div>
-            <span className="text-[#f1f5f9] font-bold text-lg tracking-tight group-hover:text-[#22d3ee] transition-colors">
-              {siteConfig.name}
-            </span>
+            <Image
+              src={assets.logo.src}
+              alt={assets.logo.alt}
+              width={assets.logo.width}
+              height={assets.logo.height}
+              priority
+              className="h-[44px] w-auto object-contain drop-shadow-[0_0_8px_rgba(34,211,238,0.25)] group-hover:drop-shadow-[0_0_14px_rgba(34,211,238,0.4)] transition-all duration-300"
+            />
           </a>
 
           {/* Desktop nav links */}
