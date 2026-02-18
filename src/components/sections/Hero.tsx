@@ -181,6 +181,8 @@ export default function Hero() {
                 loading="eager"
                 quality={85}
               />
+              {/* Gradient en bas de l'image */}
+              <div className="absolute bottom-0 inset-x-0 h-32 bg-gradient-to-t from-[#0f172a] to-transparent pointer-events-none" />
             </div>
           </motion.div>
         </div>
