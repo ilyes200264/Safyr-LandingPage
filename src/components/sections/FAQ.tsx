@@ -32,10 +32,10 @@ export default function FAQ() {
         >
           <Badge variant="cyan">FAQ</Badge>
           <h2 className="text-4xl sm:text-5xl font-bold text-[#f1f5f9]">
-            Frequently asked questions
+            Questions fréquemment posées
           </h2>
           <p className="text-[#94a3b8] text-lg">
-            Everything you need to know before making a decision.
+            Tout ce que vous devez savoir avant de prendre une décision.
           </p>
         </motion.div>
 

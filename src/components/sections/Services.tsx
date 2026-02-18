@@ -53,13 +53,13 @@ export default function Services() {
           transition={{ duration: 0.7 }}
           className="text-center mb-16 flex flex-col items-center gap-4"
         >
-          <Badge variant="cyan">Platform Features</Badge>
+          <Badge variant="cyan">Fonctionnalités de la plateforme</Badge>
           <h2 className="text-4xl sm:text-5xl font-bold text-[#f1f5f9]">
-            Everything your team needs
+            Tout ce dont votre société de gardiennage a besoin
           </h2>
           <p className="text-lg text-[#94a3b8] max-w-2xl">
-            From onboarding to payroll, Safyr covers every HR and operations
-            workflow in a single, unified platform.
+            De la gestion RH à la paie, en passant par les registres de gardiennage, Safyr couvre chaque flux de travail RH et opérationnel
+            dans une plateforme unique et unifiée.
           </p>
         </motion.div>
 

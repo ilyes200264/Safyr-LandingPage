@@ -1,13 +1,30 @@
+import dynamic from "next/dynamic";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import Hero from "@/components/sections/Hero";
-import Stats from "@/components/sections/Stats";
-import About from "@/components/sections/About";
-import Services from "@/components/sections/Services";
-import HowItWorks from "@/components/sections/HowItWorks";
-import Testimonials from "@/components/sections/Testimonials";
-import FAQ from "@/components/sections/FAQ";
-import Contact from "@/components/sections/Contact";
+
+// Lazy load les sections pour améliorer les performances
+const Stats = dynamic(() => import("@/components/sections/Stats"), {
+  loading: () => <div className="h-32" />,
+});
+const About = dynamic(() => import("@/components/sections/About"), {
+  loading: () => <div className="h-32" />,
+});
+const Services = dynamic(() => import("@/components/sections/Services"), {
+  loading: () => <div className="h-32" />,
+});
+const HowItWorks = dynamic(() => import("@/components/sections/HowItWorks"), {
+  loading: () => <div className="h-32" />,
+});
+const Testimonials = dynamic(() => import("@/components/sections/Testimonials"), {
+  loading: () => <div className="h-32" />,
+});
+const FAQ = dynamic(() => import("@/components/sections/FAQ"), {
+  loading: () => <div className="h-32" />,
+});
+const Contact = dynamic(() => import("@/components/sections/Contact"), {
+  loading: () => <div className="h-32" />,
+});
 
 export default function Home() {
   return (

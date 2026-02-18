@@ -47,7 +47,7 @@ export function BeamsBackground({
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const beamsRef = useRef<Beam[]>([]);
   const animationFrameRef = useRef<number>(0);
-  const MINIMUM_BEAMS = 20;
+  const MINIMUM_BEAMS = 8; // Réduit de 20 à 8 pour améliorer les performances
 
   const opacityMap = { subtle: 0.7, medium: 0.85, strong: 1 };
 
@@ -64,7 +64,7 @@ export function BeamsBackground({
       canvas.style.width = `${window.innerWidth}px`;
       canvas.style.height = `${window.innerHeight}px`;
       ctx.scale(dpr, dpr);
-      const totalBeams = MINIMUM_BEAMS * 1.5;
+      const totalBeams = MINIMUM_BEAMS; // Réduit pour améliorer les performances
       beamsRef.current = Array.from({ length: totalBeams }, () =>
         createBeam(canvas.width, canvas.height)
       );
@@ -112,7 +112,7 @@ export function BeamsBackground({
     function animate() {
       if (!canvas || !ctx) return;
       ctx.clearRect(0, 0, canvas.width, canvas.height);
-      ctx.filter = "blur(35px)";
+      ctx.filter = "blur(25px)"; // Réduit le blur pour améliorer les performances
       const totalBeams = beamsRef.current.length;
       beamsRef.current.forEach((beam, index) => {
         beam.y -= beam.speed;
@@ -136,14 +136,10 @@ export function BeamsBackground({
       <canvas
         ref={canvasRef}
         className="absolute inset-0 pointer-events-none"
-        style={{ filter: "blur(15px)" }}
+        style={{ filter: "blur(10px)" }} // Réduit le blur supplémentaire
       />
-      <motion.div
-        className="absolute inset-0 bg-[#1e293b]/5 pointer-events-none"
-        animate={{ opacity: [0.05, 0.15, 0.05] }}
-        transition={{ duration: 10, ease: "easeInOut", repeat: Infinity }}
-        style={{ backdropFilter: "blur(50px)" }}
-      />
+      {/* Animation simplifiée pour réduire la charge */}
+      <div className="absolute inset-0 bg-[#1e293b]/5 pointer-events-none" />
       <div className="relative z-10">{children}</div>
     </div>
   );

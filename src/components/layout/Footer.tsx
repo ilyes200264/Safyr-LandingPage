@@ -104,13 +104,13 @@ export default function Footer() {
           </p>
           <div className="flex gap-5">
             <a href="#" className="text-xs text-[#64748b] hover:text-[#94a3b8] transition-colors">
-              Privacy Policy
+              Politique de confidentialité
             </a>
             <a href="#" className="text-xs text-[#64748b] hover:text-[#94a3b8] transition-colors">
-              Terms of Service
+              Conditions d'utilisation
             </a>
             <a href="#" className="text-xs text-[#64748b] hover:text-[#94a3b8] transition-colors">
-              Cookie Policy
+              Politique des cookies
             </a>
           </div>
         </div>

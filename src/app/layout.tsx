@@ -18,13 +18,14 @@ export const metadata: Metadata = {
   title: `${siteConfig.name} — ${siteConfig.tagline}`,
   description: siteConfig.description,
   keywords: [
-    "HR management",
-    "payroll software",
-    "digital logbook",
-    "workforce management",
-    "HR platform",
-    "compliance",
-    "operations management",
+    "gestion RH gardiennage",
+    "logiciel paie gardiennage",
+    "registre numérique gardiennage",
+    "gestion agents sécurité",
+    "plateforme RH gardiennage",
+    "conformité gardiennage",
+    "société de gardiennage",
+    "gestion opérations sécurité",
   ],
   openGraph: {
     title: `${siteConfig.name} — ${siteConfig.tagline}`,
@@ -39,7 +40,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="fr" className="dark">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased bg-[#0f172a] text-[#f1f5f9]`}
       >

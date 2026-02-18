@@ -2,6 +2,7 @@
 
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
+import Image from "next/image";
 import { Quote } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { siteConfig } from "@/config/site";
@@ -36,13 +37,13 @@ export default function Testimonials() {
           transition={{ duration: 0.7 }}
           className="text-center mb-16 flex flex-col items-center gap-4"
         >
-          <Badge variant="cyan">Testimonials</Badge>
+          <Badge variant="cyan">Témoignages</Badge>
           <h2 className="text-4xl sm:text-5xl font-bold text-[#f1f5f9]">
-            What our customers say
+            Ce que disent nos clients
           </h2>
           <p className="text-lg text-[#94a3b8] max-w-xl">
-            Hundreds of HR and operations teams trust Safyr to run their
-            organizations every day.
+            Des centaines de sociétés de gardiennage font confiance à Safyr pour gérer leurs
+            équipes d'agents de sécurité au quotidien.
           </p>
         </motion.div>
 
@@ -69,10 +70,13 @@ export default function Testimonials() {
 
               {/* Author */}
               <div className="flex items-center gap-3 mt-5 pt-5 border-t border-[#2d4160]/60">
-                <img
+                <Image
                   src={assets.avatars[t.avatar]}
                   alt={t.name}
+                  width={36}
+                  height={36}
                   className="w-9 h-9 rounded-full object-cover border border-[#2d4160] shrink-0"
+                  loading="lazy"
                 />
                 <div>
                   <p className="text-sm font-semibold text-[#f1f5f9]">{t.name}</p>

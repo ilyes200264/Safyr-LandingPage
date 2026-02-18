@@ -2,6 +2,7 @@
 
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
+import Image from "next/image";
 import { Shield, Zap, Users, BarChart3 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { siteConfig } from "@/config/site";
@@ -50,10 +51,13 @@ export default function About() {
             className="relative"
           >
             <div className="relative rounded-2xl overflow-hidden border border-[#2d4160]/60 shadow-[0_16px_48px_rgba(0,0,0,0.5)]">
-              <img
+              <Image
                 src={assets.images.team}
-                alt="Safyr team at work"
+                alt="Équipe de gardiennage au travail"
+                width={800}
+                height={420}
                 className="w-full h-[420px] object-cover"
+                loading="lazy"
               />
               {/* overlay */}
               <div className="absolute inset-0 bg-gradient-to-t from-[#1e293b]/80 via-transparent to-transparent" />
@@ -64,7 +68,7 @@ export default function About() {
                 </div>
                 <div>
                   <p className="text-2xl font-bold text-[#f1f5f9]">3×</p>
-                  <p className="text-xs text-[#64748b]">Faster HR Processing</p>
+                  <p className="text-xs text-[#64748b]">Traitement RH plus rapide</p>
                 </div>
               </div>
             </div>
