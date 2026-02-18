@@ -39,39 +39,118 @@ export default function HowItWorks() {
 
         {/* Steps */}
         <div className="relative">
-          {/* Connector line */}
-          <div className="hidden lg:block absolute top-[52px] left-[calc(12.5%+32px)] right-[calc(12.5%+32px)] h-px">
+          {/* Connector line - seulement entre les 2 premiers points */}
+          <div className="hidden lg:block absolute top-[52px] left-[calc(25%+32px)] right-[calc(25%+32px)] h-px">
             <div className="w-full h-full bg-gradient-to-r from-[#22d3ee]/20 via-[#22d3ee]/50 to-[#22d3ee]/20" />
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {siteConfig.howItWorks.map((step, i) => (
-              <motion.div
-                key={step.step}
-                initial={{ opacity: 0, y: 30 }}
-                animate={inView ? { opacity: 1, y: 0 } : {}}
-                transition={{ duration: 0.6, delay: i * 0.12 }}
-                className="flex flex-col items-center text-center group"
-              >
-                {/* Step number circle */}
-                <div className="relative mb-6">
-                  <div className="w-16 h-16 rounded-full border-2 border-[#22d3ee]/40 bg-[#0f172a] flex items-center justify-center group-hover:border-[#22d3ee] transition-colors duration-300 shadow-[0_0_20px_rgba(34,211,238,0.1)] group-hover:shadow-[0_0_28px_rgba(34,211,238,0.25)]">
-                    <span className="text-xl font-bold text-[#22d3ee]">
-                      {step.step}
-                    </span>
-                  </div>
-                  {/* Pulse ring */}
-                  <div className="absolute inset-0 rounded-full border border-[#22d3ee]/20 scale-125 opacity-0 group-hover:opacity-100 group-hover:scale-150 transition-all duration-500" />
-                </div>
+          <div className="flex flex-col gap-12">
+            {/* Première ligne : Points 1 et 2 */}
+            <div className="grid sm:grid-cols-2 gap-8 items-start">
+              {siteConfig.howItWorks.slice(0, 2).map((step, i) => {
+                // Mapping des vidéos pour chaque étape
+                const videos = ["/rh.mp4", "/maincourante.mp4", "/demo.mp4"];
+                const videoSrc = videos[i];
 
-                <h3 className="text-lg font-semibold text-[#f1f5f9] mb-3">
-                  {step.title}
-                </h3>
-                <p className="text-sm text-[#64748b] group-hover:text-[#94a3b8] transition-colors leading-relaxed">
-                  {step.description}
-                </p>
-              </motion.div>
-            ))}
+                return (
+                  <motion.div
+                    key={step.step}
+                    initial={{ opacity: 0, y: 30 }}
+                    animate={inView ? { opacity: 1, y: 0 } : {}}
+                    transition={{ duration: 0.6, delay: i * 0.12 }}
+                    className="flex flex-col items-center text-center group h-full"
+                  >
+                    {/* Step number circle */}
+                    <div className="relative mb-6">
+                      <div className="w-16 h-16 rounded-full border-2 border-[#22d3ee]/40 bg-[#0f172a] flex items-center justify-center group-hover:border-[#22d3ee] transition-colors duration-300 shadow-[0_0_20px_rgba(34,211,238,0.1)] group-hover:shadow-[0_0_28px_rgba(34,211,238,0.25)]">
+                        <span className="text-xl font-bold text-[#22d3ee]">
+                          {step.step}
+                        </span>
+                      </div>
+                      {/* Pulse ring */}
+                      <div className="absolute inset-0 rounded-full border border-[#22d3ee]/20 scale-125 opacity-0 group-hover:opacity-100 group-hover:scale-150 transition-all duration-500" />
+                    </div>
+
+                    <h3 className="text-lg font-semibold text-[#f1f5f9] mb-3">
+                      {step.title}
+                    </h3>
+                    <p className="text-sm text-[#64748b] group-hover:text-[#94a3b8] transition-colors leading-relaxed mb-4">
+                      {step.description}
+                    </p>
+
+                    {/* Video */}
+                    {videoSrc && (
+                      <div className="w-full max-w-lg rounded-lg overflow-hidden border border-[#2d4160]/60 shadow-lg">
+                        <video
+                          autoPlay
+                          loop
+                          muted
+                          playsInline
+                          className="w-full h-auto pointer-events-none"
+                          style={{ display: "block" }}
+                        >
+                          <source src={videoSrc} type="video/mp4" />
+                          Votre navigateur ne supporte pas la lecture de vidéos.
+                        </video>
+                      </div>
+                    )}
+                  </motion.div>
+                );
+              })}
+            </div>
+
+            {/* Deuxième ligne : Point 3 centré */}
+            <div className="flex justify-center">
+              {siteConfig.howItWorks.slice(2, 3).map((step, i) => {
+                const videoSrc = "/demo.mp4";
+                const actualIndex = 2; // Index réel pour l'animation
+
+                return (
+                  <motion.div
+                    key={step.step}
+                    initial={{ opacity: 0, y: 30 }}
+                    animate={inView ? { opacity: 1, y: 0 } : {}}
+                    transition={{ duration: 0.6, delay: actualIndex * 0.12 }}
+                    className="flex flex-col items-center text-center group max-w-md"
+                  >
+                    {/* Step number circle */}
+                    <div className="relative mb-6">
+                      <div className="w-16 h-16 rounded-full border-2 border-[#22d3ee]/40 bg-[#0f172a] flex items-center justify-center group-hover:border-[#22d3ee] transition-colors duration-300 shadow-[0_0_20px_rgba(34,211,238,0.1)] group-hover:shadow-[0_0_28px_rgba(34,211,238,0.25)]">
+                        <span className="text-xl font-bold text-[#22d3ee]">
+                          {step.step}
+                        </span>
+                      </div>
+                      {/* Pulse ring */}
+                      <div className="absolute inset-0 rounded-full border border-[#22d3ee]/20 scale-125 opacity-0 group-hover:opacity-100 group-hover:scale-150 transition-all duration-500" />
+                    </div>
+
+                    <h3 className="text-lg font-semibold text-[#f1f5f9] mb-3">
+                      {step.title}
+                    </h3>
+                    <p className="text-sm text-[#64748b] group-hover:text-[#94a3b8] transition-colors leading-relaxed mb-4">
+                      {step.description}
+                    </p>
+
+                    {/* Video */}
+                    {videoSrc && (
+                      <div className="w-full max-w-[240px] rounded-lg overflow-hidden border border-[#2d4160]/60 shadow-lg">
+                        <video
+                          autoPlay
+                          loop
+                          muted
+                          playsInline
+                          className="w-full h-auto pointer-events-none"
+                          style={{ display: "block" }}
+                        >
+                          <source src={videoSrc} type="video/mp4" />
+                          Votre navigateur ne supporte pas la lecture de vidéos.
+                        </video>
+                      </div>
+                    )}
+                  </motion.div>
+                );
+              })}
+            </div>
           </div>
         </div>
       </div>

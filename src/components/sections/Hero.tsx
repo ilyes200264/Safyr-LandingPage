@@ -14,16 +14,16 @@ const containerVariants: Variants = {
   hidden: { opacity: 0 },
   visible: {
     opacity: 1,
-    transition: { staggerChildren: 0.15, delayChildren: 0.2 },
+    transition: { staggerChildren: 0.1, delayChildren: 0.1 }, // Réduit les délais
   },
 };
 
 const itemVariants: Variants = {
-  hidden: { opacity: 0, y: 30 },
+  hidden: { opacity: 0, y: 20 }, // Réduit le déplacement
   visible: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.7, ease: "easeOut" },
+    transition: { duration: 0.5, ease: "easeOut" }, // Réduit la durée
   },
 };
 
@@ -38,8 +38,8 @@ export default function Hero() {
       id="hero"
       className="relative min-h-screen flex items-center justify-center overflow-hidden bg-[#0f172a]"
     >
-      {/* Beams background */}
-      <BeamsBackground className="absolute inset-0" intensity="medium" />
+      {/* Beams background - optimisé pour les performances */}
+      <BeamsBackground className="absolute inset-0" intensity="subtle" />
 
       {/* Radial gradient center glow */}
       <div className="absolute inset-0 pointer-events-none">
@@ -87,8 +87,8 @@ export default function Hero() {
               {siteConfig.hero.headline
                 .split(" ")
                 .reduce<React.ReactNode[]>((acc, word, i, arr) => {
-                  // Highlight "RH" and "Opérations"
-                  const highlighted = ["RH", "Opérations", "Gardiennage"];
+                // Highlight "RH" and "Main courante digitale"
+                const highlighted = ["RH", "Main", "courante", "digitale", "Gardiennage"];
                   const el = highlighted.includes(word) || highlighted.some(h => word.startsWith(h)) ? (
                     <span key={i} className="text-[#22d3ee]">
                       {word}
@@ -165,9 +165,9 @@ export default function Hero() {
 
           {/* Right column - Hero Image */}
           <motion.div
-            initial={{ opacity: 0, x: 60, scale: 0.9 }}
+            initial={{ opacity: 0, x: 40, scale: 0.95 }} // Réduit les valeurs
             animate={{ opacity: 1, x: 0, scale: 1 }}
-            transition={{ duration: 0.8, delay: 0.4, ease: [0.25, 0.46, 0.45, 0.94] }}
+            transition={{ duration: 0.6, delay: 0.2, ease: "easeOut" }} // Animation plus rapide
             className="relative flex justify-center lg:justify-end"
           >
             <div className="relative w-full max-w-lg">
@@ -178,6 +178,8 @@ export default function Hero() {
                 height={600}
                 className="w-full h-auto object-contain"
                 priority
+                loading="eager"
+                quality={85}
               />
             </div>
           </motion.div>

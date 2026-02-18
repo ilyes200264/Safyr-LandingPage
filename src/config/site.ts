@@ -5,9 +5,9 @@
 
 export const siteConfig = {
   name: "Safyr",
-  tagline: "Plateforme RH & Opérations pour Gardiennage",
+  tagline: "Plateforme RH & Main courante digitale pour Gardiennage",
   description:
-    "Safyr unifie la gestion RH, les registres numériques, la paie et les opérations en une plateforme puissante spécialement conçue pour les sociétés de gardiennage.",
+    "Safyr unifie la gestion RH, les registres numériques, la paie et la main courante digitale en une plateforme puissante spécialement conçue pour les sociétés de gardiennage.",
   url: "https://safyr.com",
 
   nav: [
@@ -20,9 +20,9 @@ export const siteConfig = {
 
   hero: {
     badge: "Approuvé par plus de 200 sociétés de gardiennage",
-    headline: "Plateforme RH & Opérations pour Gardiennage",
+    headline: "Plateforme RH & Main courante digitale pour Gardiennage",
     subheadline:
-      "Safyr unifie la gestion RH, les registres numériques, la paie et les opérations en une plateforme puissante spécialement conçue pour les sociétés de gardiennage.",
+      "Safyr unifie la gestion RH, les registres numériques, la paie et la main courante digitale en une plateforme puissante spécialement conçue pour les sociétés de gardiennage.",
     cta: "Nous contacter",
     ctaHref: "#contact",
     secondaryCta: "Voir comment ça marche",
@@ -96,27 +96,21 @@ export const siteConfig = {
   howItWorks: [
     {
       step: "01",
-      title: "Configurez votre société de gardiennage",
+      title: "Module RH",
       description:
-        "Importez vos agents de sécurité, définissez les sites à surveiller et configurez les rôles et habilitations en moins de 30 minutes grâce à notre assistant d'intégration guidé.",
+        "Gérez vos agents de sécurité avec le module RH : dossiers complets, certifications, habilitations, formations, évaluations de performance et gestion de la paie, le tout centralisé en un seul endroit.",
     },
     {
       step: "02",
-      title: "Configurez vos flux de travail",
+      title: "Module Main courante digitale",
       description:
-        "Personnalisez les processus RH, les règles de paie spécifiques au gardiennage, les politiques de congés, les plannings de garde et les paramètres de conformité réglementaire.",
+        "Utilisez la main courante digitale pour suivre les présences, les rondes de sécurité, les incidents et générer des rapports conformes aux exigences réglementaires en temps réel. Tous vos enregistrements sont traçables et auditable pour une conformité totale.",
     },
     {
       step: "03",
-      title: "Mettez en ligne et gérez",
+      title: "Application mobile pour les agents",
       description:
-        "Vos agents commencent à enregistrer leurs présences, leurs rondes et leurs rapports immédiatement — toutes les données affluent vers votre hub opérationnel en temps réel.",
-    },
-    {
-      step: "04",
-      title: "Analysez et optimisez",
-      description:
-        "Examinez les analyses de vos équipes de gardiennage, repérez les goulots d'étranglement et générez des rapports de conformité réglementaire en un clic.",
+        "Vos agents utilisent l'application mobile pour enregistrer leurs présences, effectuer leurs rondes, signaler des incidents et consulter leurs plannings directement depuis leur smartphone.",
     },
   ],
 
