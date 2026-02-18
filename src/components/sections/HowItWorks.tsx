@@ -27,13 +27,13 @@ export default function HowItWorks() {
           transition={{ duration: 0.7 }}
           className="text-center mb-20 flex flex-col items-center gap-4"
         >
-          <Badge variant="cyan">How It Works</Badge>
+          <Badge variant="cyan">Comment ça marche</Badge>
           <h2 className="text-4xl sm:text-5xl font-bold text-[#f1f5f9]">
-            Up and running in days, not months
+            Opérationnel en quelques jours, pas des mois
           </h2>
           <p className="text-lg text-[#94a3b8] max-w-xl">
-            Our guided setup gets your organization live quickly without
-            disrupting your existing workflows.
+            Notre configuration guidée met votre société de gardiennage en ligne rapidement sans
+            perturber vos opérations de sécurité existantes.
           </p>
         </motion.div>
 

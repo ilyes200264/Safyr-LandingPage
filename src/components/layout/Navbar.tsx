@@ -50,7 +50,7 @@ export default function Navbar() {
               e.preventDefault();
               window.scrollTo({ top: 0, behavior: "smooth" });
             }}
-            aria-label={`${siteConfig.name} — back to top`}
+            aria-label={`${siteConfig.name} — retour en haut`}
           >
             <Image
               src={assets.logo.src}
@@ -82,14 +82,14 @@ export default function Navbar() {
               size="sm"
               onClick={() => handleNavClick("#contact")}
             >
-              Book a Demo
+              Réserver une démo
             </Button>
             <Button
               variant="primary"
               size="sm"
               onClick={() => handleNavClick("#contact")}
             >
-              Contact Us
+              Nous contacter
             </Button>
           </div>
 
@@ -97,7 +97,7 @@ export default function Navbar() {
           <button
             onClick={() => dispatch(toggleMobileMenu())}
             className="md:hidden text-[#94a3b8] hover:text-[#f1f5f9] p-2 rounded-md hover:bg-[rgba(255,255,255,0.05)] transition-all"
-            aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
+            aria-label={mobileMenuOpen ? "Fermer le menu" : "Ouvrir le menu"}
           >
             {mobileMenuOpen ? <X size={22} /> : <Menu size={22} />}
           </button>
@@ -130,14 +130,14 @@ export default function Navbar() {
                   onClick={() => handleNavClick("#contact")}
                   className="w-full justify-center"
                 >
-                  Book a Demo
+                  Réserver une démo
                 </Button>
                 <Button
                   variant="primary"
                   onClick={() => handleNavClick("#contact")}
                   className="w-full justify-center"
                 >
-                  Contact Us
+                  Nous contacter
                 </Button>
               </div>
             </div>

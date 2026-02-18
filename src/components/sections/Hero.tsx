@@ -84,8 +84,8 @@ export default function Hero() {
             {siteConfig.hero.headline
               .split(" ")
               .reduce<React.ReactNode[]>((acc, word, i, arr) => {
-                // Highlight "HR" and "Operations"
-                const highlighted = ["HR", "Operations"];
+                // Highlight "RH" and "Opérations"
+                const highlighted = ["RH", "Opérations", "Gardiennage"];
                 const el = highlighted.includes(word) || highlighted.some(h => word.startsWith(h)) ? (
                   <span key={i} className="text-[#22d3ee]">
                     {word}
@@ -153,9 +153,9 @@ export default function Hero() {
               ))}
             </div>
             <p className="text-sm text-[#94a3b8]">
-              Trusted by{" "}
-              <span className="text-[#f1f5f9] font-semibold">500+ companies</span>{" "}
-              worldwide
+              Approuvé par{" "}
+              <span className="text-[#f1f5f9] font-semibold">plus de 200 sociétés de gardiennage</span>{" "}
+              en France
             </p>
           </motion.div>
         </motion.div>
@@ -180,10 +180,10 @@ export default function Hero() {
             {/* Dashboard content */}
             <div className="grid grid-cols-4 gap-3 p-5">
               {[
-                { label: "Total Employees", value: "1,284", change: "+12%" },
-                { label: "Payroll Processed", value: "$2.4M", change: "+8%" },
-                { label: "Compliance Rate", value: "99.2%", change: "+2%" },
-                { label: "Pending Tasks", value: "7", change: "-5" },
+                { label: "Agents actifs", value: "1,284", change: "+12%" },
+                { label: "Paie traitée", value: "$2.4M", change: "+8%" },
+                { label: "Taux de conformité", value: "99.2%", change: "+2%" },
+                { label: "Sites surveillés", value: "247", change: "+15" },
               ].map((card) => (
                 <div
                   key={card.label}

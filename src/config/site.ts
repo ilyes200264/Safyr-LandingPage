@@ -5,222 +5,222 @@
 
 export const siteConfig = {
   name: "Safyr",
-  tagline: "Management & Security Platform",
+  tagline: "Plateforme RH & Opérations pour Gardiennage",
   description:
-    "Safyr unifies HR management, digital logbooks, payroll, and operations into one powerful platform for growing companies.",
+    "Safyr unifie la gestion RH, les registres numériques, la paie et les opérations en une plateforme puissante spécialement conçue pour les sociétés de gardiennage.",
   url: "https://safyr.com",
 
   nav: [
-    { label: "Features", href: "#services" },
-    { label: "How It Works", href: "#how-it-works" },
-    { label: "Testimonials", href: "#testimonials" },
+    { label: "Fonctionnalités", href: "#services" },
+    { label: "Comment ça marche", href: "#how-it-works" },
+    { label: "Témoignages", href: "#testimonials" },
     { label: "FAQ", href: "#faq" },
     { label: "Contact", href: "#contact" },
   ],
 
   hero: {
-    badge: "Trusted by 500+ companies",
-    headline: "All-in-One HR & Operations Platform",
+    badge: "Approuvé par plus de 200 sociétés de gardiennage",
+    headline: "Plateforme RH & Opérations pour Gardiennage",
     subheadline:
-      "Safyr unifies HR management, digital logbooks, payroll, and operations into one powerful platform for growing companies.",
-    cta: "Contact Us",
+      "Safyr unifie la gestion RH, les registres numériques, la paie et les opérations en une plateforme puissante spécialement conçue pour les sociétés de gardiennage.",
+    cta: "Nous contacter",
     ctaHref: "#contact",
-    secondaryCta: "See How It Works",
+    secondaryCta: "Voir comment ça marche",
     secondaryCtaHref: "#how-it-works",
   },
 
   stats: [
-    { value: "500+", label: "Companies Onboarded" },
-    { value: "50k+", label: "Employees Managed" },
-    { value: "99.9%", label: "Platform Uptime" },
-    { value: "3x", label: "Faster HR Processing" },
+    { value: "200+", label: "Sociétés de gardiennage" },
+    { value: "15k+", label: "Agents de sécurité gérés" },
+    { value: "99.9%", label: "Disponibilité de la plateforme" },
+    { value: "3x", label: "Traitement RH plus rapide" },
   ],
 
   about: {
-    badge: "About Safyr",
-    headline: "Built for teams that move fast",
-    body: "Safyr was founded to remove the operational burden from HR and management teams. We built a platform that integrates every workflow — from hire to retire — into a single, auditable, intelligent system. Whether you manage 10 or 10,000 employees, Safyr scales with your ambitions.",
+    badge: "À propos de Safyr",
+    headline: "Conçu pour les sociétés de gardiennage",
+    body: "Safyr a été créé pour alléger la charge opérationnelle des équipes RH et de gestion des sociétés de gardiennage. Nous avons construit une plateforme qui intègre chaque flux de travail — de l'embauche à la retraite — dans un système unique, auditable et intelligent. Que vous gériez 10 ou 10 000 agents de sécurité, Safyr s'adapte à vos ambitions.",
     values: [
-      { icon: "Shield", label: "Compliance-first design" },
-      { icon: "Zap", label: "Real-time operations" },
-      { icon: "Users", label: "People-centric workflows" },
-      { icon: "BarChart3", label: "Data-driven decisions" },
+      { icon: "Shield", label: "Conception axée sur la conformité" },
+      { icon: "Zap", label: "Opérations en temps réel" },
+      { icon: "Users", label: "Gestion centralisée des agents" },
+      { icon: "BarChart3", label: "Décisions basées sur les données" },
     ],
   },
 
   services: [
     {
       icon: "Users",
-      title: "HR Management",
+      title: "Gestion RH des agents",
       description:
-        "Centralize employee records, onboarding workflows, org charts, and performance reviews in one place.",
+        "Centralisez les dossiers de vos agents de sécurité, leurs certifications, habilitations, formations et évaluations de performance en un seul endroit.",
     },
     {
       icon: "BookOpen",
-      title: "Digital Logbook",
+      title: "Registre numérique de gardiennage",
       description:
-        "Track attendance, shifts, and daily activity logs with real-time sync and audit-ready records.",
+        "Suivez les présences, les quarts de travail, les rondes et les journaux d'activité quotidienne avec une synchronisation en temps réel et des enregistrements prêts pour l'audit.",
     },
     {
       icon: "DollarSign",
-      title: "Payroll Automation",
+      title: "Automatisation de la paie",
       description:
-        "Automate salary calculations, deductions, tax compliance, and pay-slip generation with zero errors.",
+        "Automatisez les calculs de salaire, les heures supplémentaires, les primes de garde, les déductions et la génération de bulletins de paie sans erreur.",
     },
     {
       icon: "ShieldCheck",
-      title: "Compliance & Reporting",
+      title: "Conformité et rapports",
       description:
-        "Stay audit-ready with built-in compliance checks, regulatory reporting, and policy enforcement.",
+        "Restez prêt pour l'audit avec des contrôles de conformité intégrés, des rapports réglementaires spécifiques au gardiennage et l'application des politiques.",
     },
     {
       icon: "Settings2",
-      title: "Operations Management",
+      title: "Gestion des opérations",
       description:
-        "Coordinate day-to-day operations, task assignments, and team workflows from a unified dashboard.",
+        "Coordonnez les affectations de sites, les plannings de garde, les rondes de sécurité et les flux de travail d'équipe depuis un tableau de bord unifié.",
     },
     {
       icon: "BarChart3",
-      title: "Analytics & Dashboards",
+      title: "Analyses et tableaux de bord",
       description:
-        "Surface workforce insights with real-time dashboards, trend analysis, and exportable reports.",
+        "Découvrez des insights sur vos équipes de gardiennage avec des tableaux de bord en temps réel, des analyses de tendances et des rapports exportables.",
     },
     {
       icon: "FolderOpen",
-      title: "Document Management",
+      title: "Gestion de documents",
       description:
-        "Store, sign, and manage contracts, policies, and employee documents securely in the cloud.",
+        "Stockez, signez et gérez les contrats d'agents, les certifications, les habilitations et les documents réglementaires en toute sécurité dans le cloud.",
     },
   ],
 
   howItWorks: [
     {
       step: "01",
-      title: "Set up your organization",
+      title: "Configurez votre société de gardiennage",
       description:
-        "Import your team, define departments, and configure roles in under 30 minutes using our guided onboarding wizard.",
+        "Importez vos agents de sécurité, définissez les sites à surveiller et configurez les rôles et habilitations en moins de 30 minutes grâce à notre assistant d'intégration guidé.",
     },
     {
       step: "02",
-      title: "Configure your workflows",
+      title: "Configurez vos flux de travail",
       description:
-        "Tailor HR processes, payroll rules, leave policies, and compliance settings to match your organization's needs.",
+        "Personnalisez les processus RH, les règles de paie spécifiques au gardiennage, les politiques de congés, les plannings de garde et les paramètres de conformité réglementaire.",
     },
     {
       step: "03",
-      title: "Go live & manage",
+      title: "Mettez en ligne et gérez",
       description:
-        "Your team starts logging, requesting, and collaborating immediately — all data flows into your operations hub in real time.",
+        "Vos agents commencent à enregistrer leurs présences, leurs rondes et leurs rapports immédiatement — toutes les données affluent vers votre hub opérationnel en temps réel.",
     },
     {
       step: "04",
-      title: "Analyze & optimize",
+      title: "Analysez et optimisez",
       description:
-        "Review workforce analytics, spot bottlenecks, and generate compliance reports with one click.",
+        "Examinez les analyses de vos équipes de gardiennage, repérez les goulots d'étranglement et générez des rapports de conformité réglementaire en un clic.",
     },
   ],
 
   testimonials: [
     {
       quote:
-        "Safyr cut our payroll processing time by 70%. What used to take our HR team a full week is now done in hours.",
+        "Safyr a réduit notre temps de traitement de la paie de 70 %. Ce qui prenait une semaine complète à notre équipe RH est maintenant fait en quelques heures. Parfait pour gérer nos 500 agents de sécurité.",
       name: "Marcus Fontaine",
-      title: "Head of HR, Novexa Group",
+      title: "Directeur RH, Sécurité Gardiennage Pro",
       avatar: 0,
     },
     {
       quote:
-        "Finally a platform that handles our logbook compliance and HR in one place. The audit trail alone has saved us from two regulatory issues.",
+        "Enfin une plateforme qui gère notre conformité du registre de gardiennage et la RH en un seul endroit. La piste d'audit seule nous a évité deux problèmes réglementaires majeurs.",
       name: "Priya Nair",
-      title: "Operations Director, BuildCore Ltd",
+      title: "Directrice des opérations, Gardiennage Sécuritas",
       avatar: 1,
     },
     {
       quote:
-        "The onboarding took less than a day and the support team was exceptional. Our managers actually enjoy using Safyr.",
+        "L'intégration a pris moins d'une journée et l'équipe de support était exceptionnelle. Nos responsables de sites apprécient vraiment d'utiliser Safyr pour gérer leurs équipes.",
       name: "Sophie Laurent",
-      title: "CEO, Artisan Collective",
+      title: "PDG, Protection & Surveillance",
       avatar: 2,
     },
     {
       quote:
-        "We manage 1,200 field workers with Safyr's digital logbook. The real-time tracking and payroll sync is exactly what we needed.",
+        "Nous gérons 1 200 agents de sécurité avec Safyr. Le suivi en temps réel des présences, des rondes et la synchronisation de la paie sont exactement ce dont nous avions besoin.",
       name: "Daniel Reyes",
-      title: "VP Operations, Fieldforce Corp",
+      title: "Directeur Opérations, Gardiennage Express",
       avatar: 3,
     },
   ],
 
   faq: [
     {
-      question: "How long does onboarding take?",
+      question: "Combien de temps prend l'intégration ?",
       answer:
-        "Most organizations are fully live within 1–3 business days. Our guided setup wizard and dedicated onboarding specialist ensure a smooth transition with zero disruption.",
+        "La plupart des sociétés de gardiennage sont entièrement opérationnelles en 1 à 3 jours ouvrables. Notre assistant de configuration guidé et notre spécialiste d'intégration dédié assurent une transition en douceur sans interruption de vos opérations.",
     },
     {
-      question: "Can Safyr handle complex payroll rules?",
+      question: "Safyr peut-il gérer des règles de paie complexes pour le gardiennage ?",
       answer:
-        "Yes. Safyr supports multi-tier salary structures, country-specific tax rules, overtime policies, bonuses, deductions, and custom payroll cycles.",
+        "Oui. Safyr prend en charge les structures salariales spécifiques au gardiennage, les heures supplémentaires, les primes de garde de nuit, les primes de week-end, les règles fiscales et les cycles de paie personnalisés adaptés aux horaires décalés.",
     },
     {
-      question: "Is our data secure?",
+      question: "Nos données sont-elles sécurisées ?",
       answer:
-        "Absolutely. Safyr is SOC 2 Type II compliant, uses AES-256 encryption at rest and in transit, and provides full data residency controls.",
+        "Absolument. Safyr est conforme SOC 2 Type II, utilise le chiffrement AES-256 au repos et en transit, et offre des contrôles complets de résidence des données. La sécurité est notre priorité, surtout pour les données sensibles de gardiennage.",
     },
     {
-      question: "Does it integrate with our existing tools?",
+      question: "S'intègre-t-il à nos outils existants ?",
       answer:
-        "Safyr integrates with accounting platforms (QuickBooks, Xero), identity providers (Okta, Azure AD), and offers a REST API for custom integrations.",
+        "Safyr s'intègre aux plateformes comptables (QuickBooks, Xero), aux systèmes de pointage, aux fournisseurs d'identité (Okta, Azure AD) et offre une API REST pour les intégrations personnalisées avec vos systèmes de gestion de sites.",
     },
     {
-      question: "What support options are available?",
+      question: "Quelles options de support sont disponibles ?",
       answer:
-        "All plans include email and chat support. Enterprise clients receive a dedicated customer success manager and 24/7 phone support.",
+        "Tous les plans incluent le support par e-mail et chat. Les clients Enterprise bénéficient d'un gestionnaire de succès client dédié et d'un support téléphonique 24/7, essentiel pour les opérations de gardiennage qui fonctionnent en continu.",
     },
     {
-      question: "Can I try Safyr before committing?",
+      question: "Puis-je essayer Safyr avant de m'engager ?",
       answer:
-        "Yes — book a personalized demo call and we'll walk you through the platform using your own organizational structure as the demo environment.",
+        "Oui — réservez un appel de démonstration personnalisé et nous vous guiderons à travers la plateforme en utilisant votre propre structure de société de gardiennage comme environnement de démonstration.",
     },
   ],
 
   contact: {
-    headline: "Let's talk about your needs",
+    headline: "Parlons de vos besoins",
     subheadline:
-      "Book a call with our team and see how Safyr fits your organization. No pressure, no jargon — just an honest conversation.",
+      "Réservez un appel avec notre équipe et découvrez comment Safyr s'adapte à votre organisation. Sans pression, sans jargon — juste une conversation honnête.",
     email: "hello@safyr.com",
     phone: "+1 (555) 012-3456",
     address: "123 Operations Ave, Suite 400, San Francisco, CA 94105",
   },
 
   footer: {
-    tagline: "The operating system for your people.",
+    tagline: "Le système d'exploitation pour vos agents de sécurité.",
     links: [
       {
-        label: "Product",
+        label: "Produit",
         items: [
-          { title: "HR Management", href: "#services" },
-          { title: "Payroll", href: "#services" },
-          { title: "Logbook", href: "#services" },
-          { title: "Analytics", href: "#services" },
+          { title: "Gestion RH", href: "#services" },
+          { title: "Paie", href: "#services" },
+          { title: "Registre de gardiennage", href: "#services" },
+          { title: "Analyses", href: "#services" },
         ],
       },
       {
-        label: "Company",
+        label: "Entreprise",
         items: [
-          { title: "About", href: "#about" },
-          { title: "Careers", href: "#" },
+          { title: "À propos", href: "#about" },
+          { title: "Carrières", href: "#" },
           { title: "Blog", href: "#" },
-          { title: "Press", href: "#" },
+          { title: "Presse", href: "#" },
         ],
       },
       {
-        label: "Legal",
+        label: "Légal",
         items: [
-          { title: "Privacy Policy", href: "#" },
-          { title: "Terms of Service", href: "#" },
-          { title: "Cookie Policy", href: "#" },
-          { title: "Security", href: "#" },
+          { title: "Politique de confidentialité", href: "#" },
+          { title: "Conditions d'utilisation", href: "#" },
+          { title: "Politique des cookies", href: "#" },
+          { title: "Sécurité", href: "#" },
         ],
       },
     ],

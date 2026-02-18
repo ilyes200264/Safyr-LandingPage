@@ -40,19 +40,19 @@ export default function Contact() {
   const contactDetails = [
     {
       icon: Mail,
-      label: "Email us",
+      label: "Envoyez-nous un e-mail",
       value: siteConfig.contact.email,
       href: `mailto:${siteConfig.contact.email}`,
     },
     {
       icon: Phone,
-      label: "Call us",
+      label: "Appelez-nous",
       value: siteConfig.contact.phone,
       href: `tel:${siteConfig.contact.phone}`,
     },
     {
       icon: MapPin,
-      label: "Visit us",
+      label: "Visitez-nous",
       value: siteConfig.contact.address,
       href: "#",
     },
@@ -131,18 +131,18 @@ export default function Contact() {
                 <div className="flex flex-col items-center justify-center gap-4 py-12 text-center">
                   <CheckCircle2 size={48} className="text-[#10b981]" />
                   <h3 className="text-xl font-semibold text-[#f1f5f9]">
-                    Message sent!
+                    Message envoyé !
                   </h3>
                   <p className="text-[#94a3b8] text-sm max-w-sm">
-                    Thank you for reaching out. Our team will get back to you
-                    within one business day.
+                    Merci de nous avoir contactés. Notre équipe vous répondra
+                    dans un délai d'un jour ouvrable.
                   </p>
                   <Button
                     variant="secondary"
                     size="sm"
                     onClick={() => dispatch(setContactFormSubmitted(false))}
                   >
-                    Send another message
+                    Envoyer un autre message
                   </Button>
                 </div>
               ) : (
@@ -153,7 +153,7 @@ export default function Contact() {
                         htmlFor="name"
                         className="text-xs font-medium text-[#94a3b8]"
                       >
-                        Full name <span className="text-[#22d3ee]">*</span>
+                        Nom complet <span className="text-[#22d3ee]">*</span>
                       </label>
                       <input
                         id="name"
@@ -162,7 +162,7 @@ export default function Contact() {
                         required
                         value={form.name}
                         onChange={handleChange}
-                        placeholder="John Smith"
+                        placeholder="Jean Dupont"
                         className="h-10 px-3 rounded-lg bg-[#0f172a] border border-[#2d4160] text-[#f1f5f9] text-sm placeholder:text-[#3d5170] focus:outline-none focus:ring-2 focus:ring-[#22d3ee]/40 focus:border-[#22d3ee]/60 transition-all"
                       />
                     </div>
@@ -171,7 +171,7 @@ export default function Contact() {
                         htmlFor="email"
                         className="text-xs font-medium text-[#94a3b8]"
                       >
-                        Work email <span className="text-[#22d3ee]">*</span>
+                        E-mail professionnel <span className="text-[#22d3ee]">*</span>
                       </label>
                       <input
                         id="email"
@@ -180,7 +180,7 @@ export default function Contact() {
                         required
                         value={form.email}
                         onChange={handleChange}
-                        placeholder="john@company.com"
+                        placeholder="jean@entreprise.com"
                         className="h-10 px-3 rounded-lg bg-[#0f172a] border border-[#2d4160] text-[#f1f5f9] text-sm placeholder:text-[#3d5170] focus:outline-none focus:ring-2 focus:ring-[#22d3ee]/40 focus:border-[#22d3ee]/60 transition-all"
                       />
                     </div>
@@ -191,7 +191,7 @@ export default function Contact() {
                       htmlFor="company"
                       className="text-xs font-medium text-[#94a3b8]"
                     >
-                      Company name
+                      Nom de l'entreprise
                     </label>
                     <input
                       id="company"
@@ -218,7 +218,7 @@ export default function Contact() {
                       rows={4}
                       value={form.message}
                       onChange={handleChange}
-                      placeholder="Tell us about your team size and what you're looking to solve..."
+                      placeholder="Parlez-nous de la taille de votre équipe et de ce que vous souhaitez résoudre..."
                       className="px-3 py-2.5 rounded-lg bg-[#0f172a] border border-[#2d4160] text-[#f1f5f9] text-sm placeholder:text-[#3d5170] focus:outline-none focus:ring-2 focus:ring-[#22d3ee]/40 focus:border-[#22d3ee]/60 transition-all resize-none"
                     />
                   </div>
@@ -251,18 +251,18 @@ export default function Contact() {
                             d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"
                           />
                         </svg>
-                        Sending...
+                        Envoi en cours...
                       </span>
                     ) : (
                       <>
                         <Send size={16} />
-                        Send Message
+                        Envoyer le message
                       </>
                     )}
                   </Button>
 
                   <p className="text-xs text-[#64748b] text-center">
-                    We respond within one business day. No spam, ever.
+                    Nous répondons dans un délai d'un jour ouvrable. Jamais de spam.
                   </p>
                 </form>
               )}
